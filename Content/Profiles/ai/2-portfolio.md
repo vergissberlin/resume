@@ -6,6 +6,10 @@
   - [24/7-Betrieb mit KI-Prognosen](#api-gateway-betrieb-mit-ki-gestützter-fehlererkennung)
     KI-gestützte Fehlererkennung im Third-Level-Support
 
+- **Cloud & API-Management**
+  - [API-Proxy bei einer Bank](#api-management-bei-einer-deutschen-bank)
+    Apigee X auf Azure und GCP
+
 - **POS & Observability**
   - [EDEKA - Observability PoC](#observability-edeka-poc)
     Integration der Gebit-Kassenlösung für EDEKA
@@ -62,6 +66,32 @@ KI-gestützte Prognosen, telefonischer Ansprechpartner für die Zentrallager.
 | Kubernetes, KEDA          | Autoscaling und Betrieb   |
 | Solace                    | Messaging, Topic-Monitoring |
 | AI/Prognose-Tools         | Frühzeitige Fehlererkennung |
+
+## Cloud & API-Management
+
+### API-Management bei einer deutschen Bank
+
+#### 08/2025 – heute
+
+Für eine Bank in Deutschland richte ich eine neue API-Management-Schicht auf Basis
+von **Apigee X** ein, als API-Proxy auf **Azure** und **GCP**. Die Anforderungen an
+IT-Sicherheit, Performance und Compliance sind hoch. Cloud-Prototypen auf beiden
+Plattformen dienen der Bewertung der besten Zielplattform.
+
+**Meine Aufgaben:** Aufbau und Konfiguration der API-Management-Schicht unter
+Einhaltung der regulatorischen und sicherheitsrelevanten Vorgaben,
+Cloud-Prototypen auf Azure und GCP, Automatisierung der Infrastruktur mit
+Terraform (Infrastructure as Code), Last- und Performancetests mit Locust.
+
+| Technologische Highlights |                                        |
+|---------------------------|----------------------------------------|
+| Apigee X                  | API-Management und API-Proxy           |
+| Azure, GCP                | Prototypen zur Plattformbewertung      |
+| Terraform                 | Infrastructure as Code                 |
+| Locust                    | Last- und Performancetests             |
+
+<!-- TODO(AI): Falls AI-Gateway-/LLM-Proxy-Aspekte (Rate Limiting, Governance,
+     Auditing) Teil des Projekts sind, hier ergänzen. -->
 
 ## Consulting
 
