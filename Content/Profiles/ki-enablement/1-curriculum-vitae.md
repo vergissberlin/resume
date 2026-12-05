@@ -9,9 +9,9 @@ Softwareentwicklung, Cloud und Architektur. Schwerpunkt ist die Einführung von
 KI in Unternehmen: Governance und Autorisierung von KI-Agenten, MCP-Gateways und
 Sicherheitsarchitektur für Agentic Coding. Als AI Agent Consultant bei Thinkport
 und als Mitgründer der kieks.me GbR (AI Consulting, MCP, Agents) berate ich zum
-governance-konformen Einsatz von KI. Enablement gehört dazu: Schulungen und
-Workshops für Teams und Kunden sowie die Organisation der LoRaWAN Leipzig
-Usergroup. Ich arbeite remote von Leipzig aus; Verfügbarkeit ⟦PLATZHALTER:
+governance-konformen Einsatz von KI. Enablement gehört dazu: Schulungen, Trainings
+und Coaching für Teams und Kunden (mehrfach als Coach tätig) sowie die
+Organisation der LoRaWAN Leipzig Usergroup. Ich arbeite remote von Leipzig aus; Verfügbarkeit ⟦PLATZHALTER:
 Verfügbarkeit⟧. Sprachen: Deutsch (Muttersprache), Englisch (C1).
 
 ## Kerndaten
@@ -73,11 +73,14 @@ Projektbeleg ergänzen, sonst streichen⟧.
 
 | Zeitraum                     | Format und Rolle                                          | Kontext                                      | Zielgruppe                                  |
 |------------------------------|-----------------------------------------------------------|----------------------------------------------|---------------------------------------------|
-| 2018 – 2019                  | Schulungen zur entwickelten Software                      | Universal Music, internationales Team (AU, USA, IN) | Team und Kunde; Teilnehmer ⟦PLATZHALTER⟧ |
+| 2018 – 2019                  | Coach und Schulungen zur entwickelten Software            | Universal Music, internationales Team (AU, USA, IN) | Team und Kunde; Teilnehmer ⟦PLATZHALTER⟧ |
 | 07/2017 – 09/2018            | Schulungen beim Kunden (UMG) und intern                   | blugento GmbH                                | ⟦PLATZHALTER: Teilnehmer⟧ |
-| 07/2009 – 08/2009            | Dozent für Webtechnologien (CMS, MVC, Frameworks, Joomla!) | Berufs-Förderungs-Werk Leipzig               | ⟦PLATZHALTER: Teilnehmer⟧ |
+| 07/2009 – 08/2009            | Dozent und Coach für Webtechnologien (CMS, MVC, Frameworks, Joomla!) | Berufs-Förderungs-Werk Leipzig               | ⟦PLATZHALTER: Teilnehmer⟧ |
 | ⟦PLATZHALTER: seit wann⟧     | Organisator der LoRaWAN Leipzig Usergroup (Meetup)        | Austausch zu IoT und LoRaWAN                 | Entwickler, Maker, Unternehmen |
 | seit 2025                    | Workshop-Angebot: KI-Assistenten und MCP im Unternehmen, Agent-Skills für Entwicklungsteams, Infrastruktur als Code und CI/CD | kieks.me GbR | Unternehmen; durchgeführte Workshops ⟦PLATZHALTER⟧ |
+
+Weitere Coachings und Trainings: ⟦PLATZHALTER: Auftraggeber, Themen, Zeiträume und
+Teilnehmerzahlen; mehrfache Einsätze bei UMG und BFW⟧.
 
 Vorträge: ⟦PLATZHALTER: Titel, Veranstaltung und Jahr, falls vorhanden⟧.
 
@@ -115,7 +118,7 @@ Vorträge: ⟦PLATZHALTER: Titel, Veranstaltung und Jahr, falls vorhanden⟧.
 | Bereich                      | Inhalte                                                                                                       |
 |------------------------------|---------------------------------------------------------------------------------------------------------------|
 | KI und Governance            | AI-Agent-Consulting, Agent-Governance und -Autorisierung, MCP (Gateway, Server, Skills), Policy-as-Code-Konzepte (OPA, Cedar, AuthZEN), Sicherheitsarchitektur für Agentic Coding |
-| Enablement und Moderation    | Schulungen und Workshops, Projekt- und Teamleitung, Anforderungsmanagement, Agil, Scrum, Kanban, Jira und Confluence |
+| Enablement und Moderation    | Coaching, Trainings, Schulungen und Workshops, Projekt- und Teamleitung, Anforderungsmanagement, Agil, Scrum, Kanban, Jira und Confluence |
 | Cloud und Architektur        | Azure, GCP, Apigee, API-Management, Terraform, Kubernetes, Docker, Ansible, OpenTelemetry (C1), Grafana |
 | Entwicklung                  | TypeScript, JavaScript, Dart und Flutter (C1), Vue.js, React Native, Python (B1), C++ (B2), SQL (B2) |
 
