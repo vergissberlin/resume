@@ -3,6 +3,8 @@
 ## Projektübersicht
 
 - **AI & Agents**
+  - [Berechtigungskonzept für KI-Agenten](#berechtigungskonzept-für-ki-agenten-bei-einer-deutschen-versicherung)
+    Agent-Governance bei einer Versicherung
   - [24/7-Betrieb mit KI-Prognosen](#api-gateway-betrieb-mit-ki-gestützter-fehlererkennung)
     KI-gestützte Fehlererkennung im Third-Level-Support
 
@@ -48,6 +50,18 @@
 
 <!-- TODO(AI): Weitere AI-Projekte (Agent-Consulting bei Thinkport, Kunden,
      Technologien) ergänzen, sobald geliefert. -->
+
+### Berechtigungskonzept für KI-Agenten bei einer deutschen Versicherung
+
+<!-- TODO(AI): Zeitraum, Rolle, Technologien (z. B. Identity/IAM, Policy-Engine,
+     Agent-Framework) und Ergebnis ergänzen. Bisher belegt: Konzept, Kunde. -->
+
+Für eine Versicherung in Deutschland konzipiere ich ein
+**Berechtigungskonzept für KI-Agenten**: Es regelt, welche Rechte Agenten in
+den Systemen des Unternehmens erhalten und wie ihr Handeln kontrollierbar bleibt.
+
+**Meine Aufgaben:** Konzeption des Berechtigungskonzepts für KI-Agenten,
+Beratung zum governance-konformen Einsatz von Agenten.
 
 ### API-Gateway-Betrieb mit KI-gestützter Fehlererkennung
 
