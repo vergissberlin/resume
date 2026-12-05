@@ -12,6 +12,7 @@ _help:
     printf '  %sbuild%s              %sDefault PDF + EPUB%s\n' "$G" "$Z" "$D" "$Z"
     printf '  %sbuild-iot%s           %sIoT profile variant%s\n' "$G" "$Z" "$D" "$Z"
     printf '  %sbuild-ai%s            %sAI architect profile variant%s\n' "$G" "$Z" "$D" "$Z"
+    printf '  %sbuild-ki-enablement%s %sCompact CV: AI consulting & enablement%s\n' "$G" "$Z" "$D" "$Z"
     printf '  %sbuild-profile%s %s<name>%s  %sCustom profile override%s\n' "$G" "$Z" "$Y" "$Z" "$D" "$Z"
     printf '  %sbuild-letter%s %s<slug>%s   %sDefault + cover letter%s\n' "$G" "$Z" "$Y" "$Z" "$D" "$Z"
     printf '  %sbuild-letter-iot%s %s<slug>%s %sIoT + cover letter%s\n' "$G" "$Z" "$Y" "$Z" "$D" "$Z"
@@ -71,6 +72,14 @@ build-ai: (_msg "Building AI profile…" "magenta")
     G=$'\033[32m' D=$'\033[2m' Z=$'\033[0m'
     printf '\n%s✓%s AI build complete. %sjust ls%s\n\n' "$G" "$Z" "$D" "$Z"
 
+# Build compact CV variant for AI consulting, enablement and training
+build-ki-enablement: (_msg "Building KI-Enablement profile…" "magenta")
+    #!/usr/bin/env bash
+    set -euo pipefail
+    ./Scripts/build.sh --profile=ki-enablement
+    G=$'\033[32m' D=$'\033[2m' Z=$'\033[0m'
+    printf '\n%s✓%s KI-Enablement build complete. %sjust ls%s\n\n' "$G" "$Z" "$D" "$Z"
+
 # Build default resume with local cover letter (e.g. `just build-letter acme-gmbh`)
 build-letter letter: (_msg "Building default + letter: {{letter}}" "cyan")
     #!/usr/bin/env bash
@@ -104,6 +113,7 @@ build-all:
     just build
     just build-iot
     just build-ai
+    just build-ki-enablement
     printf '%s✓%s All builds complete.\n\n' "$G" "$Z"
 
 # Remove build artifacts

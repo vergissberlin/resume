@@ -1,0 +1,57 @@
+name: Preview KI-Enablement CV
+
+# Builds the compact ki-enablement CV for pull requests and checks the limits
+# (max. 4 pages, below 2 MB). The PDF is attached as a workflow artifact.
+
+on:
+  pull_request:
+    paths:
+      - 'Content/Profiles/ki-enablement/**'
+      - 'Content/Profiles/ai/2-portfolio.md'
+      - '.env.ki-enablement'
+      - 'Template/Config/defaults-pdf-ki-enablement.yml'
+      - 'Scripts/**'
+      - '.github/workflows/preview-ki-enablement.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    name: build & check KI-Enablement CV
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout sources
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          fetch-tags: true
+
+      - name: Read dotenv vars
+        uses: xom9ikk/dotenv@v2
+
+      - name: Create temporary folders
+        run: mkdir -p Results Temp
+
+      - name: Build KI-Enablement profile
+        run: ./Scripts/build.sh --profile=ki-enablement
+
+      - name: Check page count and file size
+        run: |
+          sudo apt-get install -y poppler-utils > /dev/null
+          pdf=$(ls Results/resume-*-ki-enablement-*.pdf | head -n 1)
+          pages=$(pdfinfo "$pdf" | awk '/^Pages:/ {print $2}')
+          size=$(stat -c %s "$pdf")
+          echo "$pdf: $pages pages, $size bytes"
+          test "$pages" -le 4
+          test "$size" -lt 2097152
+          pdftotext "$pdf" - | grep -q "André Lademann"
+
+      - name: Upload preview
+        uses: actions/upload-artifact@v4
+        with:
+          name: ki-enablement-preview
+          path: Results/*.pdf
+          if-no-files-found: error
+          retention-days: 14

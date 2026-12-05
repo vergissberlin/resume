@@ -48,7 +48,7 @@ fi
 # Load profile-specific env overrides if a profile is set
 if [ -n "$PROFILE" ] && [ -f ".env.${PROFILE}" ]; then
   set -a
-  source ".env.${PROFILE}"
+  . "./.env.${PROFILE}"
   set +a
 fi
 
@@ -56,7 +56,7 @@ fi
 if [ -f "Content/Application/.env" ]; then
   set -a
   # shellcheck disable=SC1091
-  source Content/Application/.env
+  . ./Content/Application/.env
   set +a
 fi
 
@@ -135,9 +135,23 @@ mkdir -p Temp
 # Copy non-markdown assets (Media, etc.) from the content directory
 cp -R Content/Media Temp/ 2>/dev/null || true
 
+# Optional per-profile file selection (space separated file names, set in .env.<profile>):
+#   RESUME_FILES           files to build as single PDFs (default: all Content/*.md)
+#   RESUME_COMBINED_FILES  files merged into the combined PDF/EPUB (default: all built files)
+file_selected() {
+  [ -z "$1" ] && return 0
+  case " $1 " in
+    *" $2 "*) return 0 ;;
+  esac
+  return 1
+}
+
 # Copy markdown files: use profile override if available, else default
 for file in Content/*.md; do
   fname=$(basename "$file")
+  if ! file_selected "$RESUME_FILES" "$fname"; then
+    continue
+  fi
   if [ -n "$PROFILE" ] && [ -f "Content/Profiles/${PROFILE}/${fname}" ]; then
     cp "Content/Profiles/${PROFILE}/${fname}" Temp/
   else
@@ -214,7 +228,12 @@ echo "\n✅\tGenerate PDF with combined content"
 
 # Combine content Markdown files into a single file (exclude cover letter)
 echo "👉\tCombine all Markdown files into a single Markdown file"
-cat Temp/[0-9]*.md > Temp/combined.md
+: > Temp/combined.md
+for file in Temp/[0-9]*.md; do
+  if file_selected "$RESUME_COMBINED_FILES" "$(basename "$file")"; then
+    cat "$file" >> Temp/combined.md
+  fi
+done
 
 # Deduplicate reference link definitions (e.g. [kieksme]: … repeated per section)
 awk '/^\[[^]]+\]: / {
