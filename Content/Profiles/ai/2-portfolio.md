@@ -7,12 +7,14 @@
     Security- und Compliance-Layer für Agent Skills und MCP-Server
   - [Berechtigungskonzept für KI-Agenten](#berechtigungskonzept-für-ki-agenten-bei-einer-deutschen-versicherung)
     Agent-Governance und Policy as Code bei einer Versicherung (Azure und GCP)
+  - [MCP Gateway bei einer Bank](#api-management-bei-einer-deutschen-bank)
+    API-Anbindung für KI-Agenten
   - [24/7-Betrieb mit KI-Prognosen](#api-gateway-betrieb-mit-ki-gestützter-fehlererkennung)
     KI-gestützte Fehlererkennung im Third-Level-Support
 
 - **Cloud & API-Management**
   - [API-Proxy bei einer Bank](#api-management-bei-einer-deutschen-bank)
-    Apigee X auf Azure und GCP
+    Apigee X auf Azure und GCP, inklusive MCP Gateway
 
 - **POS & Observability**
   - [EDEKA - Observability PoC](#observability-edeka-poc)
@@ -132,7 +134,8 @@ Plattformen dienen der Bewertung der besten Zielplattform.
 **Meine Aufgaben:** Aufbau und Konfiguration der API-Management-Schicht unter
 Einhaltung der regulatorischen und sicherheitsrelevanten Vorgaben,
 Cloud-Prototypen auf Azure und GCP, Automatisierung der Infrastruktur mit
-Terraform (Infrastructure as Code), Last- und Performancetests mit Locust.
+Terraform (Infrastructure as Code), Last- und Performancetests mit Locust,
+Aufbau eines **MCP Gateways**, über das KI-Agenten APIs der Bank nutzen können.
 
 | Technologische Highlights |                                        |
 |---------------------------|----------------------------------------|
@@ -140,9 +143,10 @@ Terraform (Infrastructure as Code), Last- und Performancetests mit Locust.
 | Azure, GCP                | Prototypen zur Plattformbewertung      |
 | Terraform                 | Infrastructure as Code                 |
 | Locust                    | Last- und Performancetests             |
+| MCP Gateway               | Anbindung von APIs an KI-Agenten       |
 
-<!-- TODO(AI): Falls AI-Gateway-/LLM-Proxy-Aspekte (Rate Limiting, Governance,
-     Auditing) Teil des Projekts sind, hier ergänzen. -->
+<!-- TODO(AI): MCP Gateway: Details und Ergebnis ergänzen (welche APIs, welche
+     Agenten, Zeitraum des MCP-Teils, Stand). Bisher belegt: nur "MCP Gateway". -->
 
 ## Consulting
 
