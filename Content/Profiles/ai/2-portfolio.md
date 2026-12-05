@@ -4,7 +4,7 @@
 
 - **AI & Agents**
   - [Berechtigungskonzept für KI-Agenten](#berechtigungskonzept-für-ki-agenten-bei-einer-deutschen-versicherung)
-    Agent-Governance bei einer Versicherung
+    Agent-Governance und Policy as Code bei einer Versicherung (Azure und GCP)
   - [24/7-Betrieb mit KI-Prognosen](#api-gateway-betrieb-mit-ki-gestützter-fehlererkennung)
     KI-gestützte Fehlererkennung im Third-Level-Support
 
@@ -53,15 +53,35 @@
 
 ### Berechtigungskonzept für KI-Agenten bei einer deutschen Versicherung
 
-<!-- TODO(AI): Zeitraum, Rolle, Technologien (z. B. Identity/IAM, Policy-Engine,
-     Agent-Framework) und Ergebnis ergänzen. Bisher belegt: Konzept, Kunde. -->
+<!-- TODO(AI): Zeitraum, Rolle und Ergebnis ergänzen (Confluence-Stand: Entwurf
+     bzw. in Arbeit, nichts als umgesetzt darstellen). Herstellernamen der
+     Governance-Produkte (Airia, SailPoint, Netskope, Aembit) nur nach
+     Freigabe durch André nennen; bis dahin generisch formuliert. -->
 
-Für eine Versicherung in Deutschland konzipiere ich ein
-**Berechtigungskonzept für KI-Agenten**: Es regelt, welche Rechte Agenten in
-den Systemen des Unternehmens erhalten und wie ihr Handeln kontrollierbar bleibt.
+Für eine Versicherung in Deutschland konzipiere ich die **Governance und
+Autorisierung von KI-Agenten**: Welche Rechte erhalten Agenten in den Systemen
+des Unternehmens, und wie bleibt ihr Handeln kontrollierbar? Zielplattformen
+sind **Azure und GCP** mit einem einheitlichen API- und MCP-Gateway.
 
-**Meine Aufgaben:** Konzeption des Berechtigungskonzepts für KI-Agenten,
-Beratung zum governance-konformen Einsatz von Agenten.
+**Meine Aufgaben:**
+
+- Entscheidungsgrundlage für Agent-Governance und -Autorisierung (Agent-Inventar,
+  Lebenszyklus, Laufzeit-Policies bei Tool- und MCP-Aufrufen, Human-in-the-Loop,
+  Audit-Nachweise) im Vergleich einer Komplettplattform mit einem Ansatz aus
+  Berechtigungsmanagement plus Gateway
+- Policy-as-Code-Konzept mit zentralem Policy Decision Point; die Gateways
+  setzen die Entscheidungen durch, Regeln liegen versioniert als Code vor
+- Gateway-Konzept auf Azure (APIM) und GCP (Apigee Hybrid), ausgerollt mit
+  Terraform
+- Sicherheitsarchitektur für Agentic Coding (Ist-Stand und Zielbild)
+
+| Technologische Highlights  |                                           |
+|----------------------------|-------------------------------------------|
+| OPA, Cedar, AuthZEN        | Policy as Code, Policy Decision Point     |
+| Azure API Management       | API- und MCP-Gateway auf Azure            |
+| Apigee Hybrid              | API- und MCP-Gateway auf GKE/AKS          |
+| Azure AI Foundry, Vertex AI | KI- und Agentenplattformen               |
+| Terraform                  | Infrastructure as Code                    |
 
 ### API-Gateway-Betrieb mit KI-gestützter Fehlererkennung
 
