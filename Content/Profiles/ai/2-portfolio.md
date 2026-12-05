@@ -3,6 +3,8 @@
 ## Projektübersicht
 
 - **AI & Agents**
+  - [Trusted Agent Platform](#trusted-agent-platform-konzept)
+    Security- und Compliance-Layer für Agent Skills und MCP-Server
   - [Berechtigungskonzept für KI-Agenten](#berechtigungskonzept-für-ki-agenten-bei-einer-deutschen-versicherung)
     Agent-Governance und Policy as Code bei einer Versicherung (Azure und GCP)
   - [24/7-Betrieb mit KI-Prognosen](#api-gateway-betrieb-mit-ki-gestützter-fehlererkennung)
@@ -50,6 +52,19 @@
 
 <!-- TODO(AI): Weitere AI-Projekte (Agent-Consulting bei Thinkport, Kunden,
      Technologien) ergänzen, sobald geliefert. -->
+
+### Trusted Agent Platform (Konzept)
+
+<!-- TODO(AI): Zeitraum und Ergebnis ergänzen. Belegt (Confluence) ist nur das
+     Konzept als Security-/Compliance-Layer für Agent Skills und MCP-Server;
+     der geplante Talk zu Skill Security hat noch keinen Termin und bleibt
+     unerwähnt. Repository: github.com/thinkportRepo/tp-skills (Demo-Idee). -->
+
+Als Grundlage für den sicheren Einsatz von KI-Agenten in regulierten Branchen
+habe ich das Konzept einer **Trusted Agent Platform** entworfen: ein
+Security- und Compliance-Layer für **Agent Skills und MCP-Server**.
+
+**Meine Aufgaben:** Konzeption und fachliche Ausarbeitung.
 
 ### Berechtigungskonzept für KI-Agenten bei einer deutschen Versicherung
 
