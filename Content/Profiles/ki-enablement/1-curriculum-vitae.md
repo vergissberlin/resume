@@ -23,8 +23,8 @@ Verfügbarkeit⟧. Sprachen: Deutsch (Muttersprache), Englisch (C1).
 | Sprachen                 | Deutsch (Muttersprache), Englisch (C1), Französisch (B1)               |
 | Staatsangehörigkeit      | ⟦PLATZHALTER: Staatsangehörigkeit⟧                                     |
 | Sicherheitsüberprüfung   | ⟦PLATZHALTER: Bereitschaft zur Sicherheitsüberprüfung ja/nein⟧         |
-| E-Mail                   | info@andrelademann.de                                                  |
-| Telefon                  | ⟦PLATZHALTER: Telefonnummer⟧                                           |
+| E-Mail                   | andre@kieks.me · andre@peaks.me                                        |
+| Telefon                  | +49 170 735 3067                                                       |
 | Online                   | linkedin.com/in/andre-lademann · blog.andrelademann.de · kieks.me      |
 
 ## KI-Erfahrung
@@ -76,6 +76,8 @@ Projektbeleg ergänzen, sonst streichen⟧.
 | 2018 – 2019                  | Coach und Schulungen zur entwickelten Software (Projekt Shop Manager) | Universal Music, internationales Team (AU, USA, IN) | Mitarbeiter von Universal Music; Teilnehmerzahl ⟦PLATZHALTER⟧ |
 | 07/2017 – 09/2018            | Schulungen intern                                         | blugento GmbH                                | ⟦PLATZHALTER: Teilnehmer⟧ |
 | 2005                         | Dozent und Coach, Weiterbildungsmaßnahme Internetseitenentwicklung (CMS, MVC, Frameworks, Joomla!) | Berufs-Förderungs-Werk Leipzig | Teilnehmer der Weiterbildung; Anzahl ⟦PLATZHALTER⟧ |
+| ⟦PLATZHALTER: seit wann⟧     | Interne Schulungen zu KI und Observability (wiederholt)   | Thinkport GmbH                               | Interne Teams; Teilnehmer ⟦PLATZHALTER⟧ |
+| ⟦PLATZHALTER: seit wann⟧     | Trainer, gelistet bei ThinkPod ⟦PLATZHALTER: Schreibweise und Themen⟧ | ThinkPod                                     | ⟦PLATZHALTER: Zielgruppe⟧ |
 | ⟦PLATZHALTER: seit wann⟧     | Organisator der LoRaWAN Leipzig Usergroup (Meetup)        | Austausch zu IoT und LoRaWAN                 | Entwickler, Maker, Unternehmen |
 | seit 2025                    | Workshop-Angebot: KI-Assistenten und MCP im Unternehmen, Agent-Skills für Entwicklungsteams, Infrastruktur als Code und CI/CD | kieks.me GbR | Unternehmen; durchgeführte Workshops ⟦PLATZHALTER⟧ |
 
