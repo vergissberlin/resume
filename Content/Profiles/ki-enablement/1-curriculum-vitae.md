@@ -73,14 +73,14 @@ Projektbeleg ergänzen, sonst streichen⟧.
 
 | Zeitraum                     | Format und Rolle                                          | Kontext                                      | Zielgruppe                                  |
 |------------------------------|-----------------------------------------------------------|----------------------------------------------|---------------------------------------------|
-| 2018 – 2019                  | Coach und Schulungen zur entwickelten Software            | Universal Music, internationales Team (AU, USA, IN) | Team und Kunde; Teilnehmer ⟦PLATZHALTER⟧ |
-| 07/2017 – 09/2018            | Schulungen beim Kunden (UMG) und intern                   | blugento GmbH                                | ⟦PLATZHALTER: Teilnehmer⟧ |
-| 07/2009 – 08/2009            | Dozent und Coach für Webtechnologien (CMS, MVC, Frameworks, Joomla!) | Berufs-Förderungs-Werk Leipzig               | ⟦PLATZHALTER: Teilnehmer⟧ |
+| 2018 – 2019                  | Coach und Schulungen zur entwickelten Software (Projekt Shop Manager) | Universal Music, internationales Team (AU, USA, IN) | Mitarbeiter von Universal Music; Teilnehmerzahl ⟦PLATZHALTER⟧ |
+| 07/2017 – 09/2018            | Schulungen intern                                         | blugento GmbH                                | ⟦PLATZHALTER: Teilnehmer⟧ |
+| 2005                         | Dozent und Coach, Weiterbildungsmaßnahme Internetseitenentwicklung (CMS, MVC, Frameworks, Joomla!) | Berufs-Förderungs-Werk Leipzig | Teilnehmer der Weiterbildung; Anzahl ⟦PLATZHALTER⟧ |
 | ⟦PLATZHALTER: seit wann⟧     | Organisator der LoRaWAN Leipzig Usergroup (Meetup)        | Austausch zu IoT und LoRaWAN                 | Entwickler, Maker, Unternehmen |
 | seit 2025                    | Workshop-Angebot: KI-Assistenten und MCP im Unternehmen, Agent-Skills für Entwicklungsteams, Infrastruktur als Code und CI/CD | kieks.me GbR | Unternehmen; durchgeführte Workshops ⟦PLATZHALTER⟧ |
 
 Weitere Coachings und Trainings: ⟦PLATZHALTER: Auftraggeber, Themen, Zeiträume und
-Teilnehmerzahlen; mehrfache Einsätze bei UMG und BFW⟧.
+Teilnehmerzahlen; weitere Einsätze bei UMG und BFW⟧.
 
 Vorträge: ⟦PLATZHALTER: Titel, Veranstaltung und Jahr, falls vorhanden⟧.
 
