@@ -3,7 +3,7 @@
 ## Projektübersicht
 
 - **AI & Agents**
-  - [Trusted Agent Platform](#trusted-agent-platform-konzept)
+  - [Trusted Agent Platform](#trusted-agent-platform)
     Security- und Compliance-Layer für Agent Skills und MCP-Server
   - [Berechtigungskonzept für KI-Agenten](#berechtigungskonzept-für-ki-agenten-bei-einer-deutschen-versicherung)
     Agent-Governance und Policy as Code bei einer Versicherung (Azure und GCP)
@@ -53,22 +53,24 @@
 <!-- TODO(AI): Weitere AI-Projekte (Agent-Consulting bei Thinkport, Kunden,
      Technologien) ergänzen, sobald geliefert. -->
 
-### Trusted Agent Platform (Konzept)
+### Trusted Agent Platform
 
-<!-- TODO(AI): Zeitraum und Ergebnis ergänzen. Belegt (Confluence) ist nur das
-     Konzept als Security-/Compliance-Layer für Agent Skills und MCP-Server;
-     der geplante Talk zu Skill Security hat noch keinen Termin und bleibt
-     unerwähnt. Repository: github.com/thinkportRepo/tp-skills (Demo-Idee). -->
+<!-- TODO(AI): Zeitraum (Start/Live-Gang), Einsatzort und messbares Ergebnis
+     ergänzen. Belegt: Konzept (Confluence) und Aussage von André, dass die
+     Plattform live ist. Der geplante Talk zu Skill Security hat noch keinen
+     Termin und bleibt unerwähnt. -->
 
 Als Grundlage für den sicheren Einsatz von KI-Agenten in regulierten Branchen
-habe ich das Konzept einer **Trusted Agent Platform** entworfen: ein
-Security- und Compliance-Layer für **Agent Skills und MCP-Server**.
+habe ich eine **Trusted Agent Platform** konzipiert: ein Security- und
+Compliance-Layer für **Agent Skills und MCP-Server**. Die Plattform ist live.
 
 **Meine Aufgaben:** Konzeption und fachliche Ausarbeitung.
 
 ### Berechtigungskonzept für KI-Agenten bei einer deutschen Versicherung
 
-<!-- TODO(AI): Zeitraum, Rolle und Ergebnis ergänzen (Confluence-Stand: Entwurf
+#### 11/2026 – heute
+
+<!-- TODO(AI): Rolle und Ergebnis ergänzen (Confluence-Stand: Entwurf
      bzw. in Arbeit, nichts als umgesetzt darstellen). Herstellernamen der
      Governance-Produkte (Airia, SailPoint, Netskope, Aembit) nur nach
      Freigabe durch André nennen; bis dahin generisch formuliert. -->
