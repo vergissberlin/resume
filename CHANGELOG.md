@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.7.0](https://github.com/vergissberlin/resume/compare/1.6.0...1.7.0) (2026-12-05)
+
+
+### Funktionen
+
+* add ai profile for AI architect applications ([#24](https://github.com/vergissberlin/resume/issues/24)) ([8910ce9](https://github.com/vergissberlin/resume/commit/8910ce97f734d841c533b9cdb2d5598169c47e9e))
+
 ## [1.6.0](https://github.com/vergissberlin/resume/compare/1.5.0...1.6.0) (2026-09-03)
 
 
