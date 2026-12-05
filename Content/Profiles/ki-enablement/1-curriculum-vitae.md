@@ -75,7 +75,7 @@ Projektbeleg ergänzen, sonst streichen⟧.
 |------------------------------|-----------------------------------------------------------|----------------------------------------------|---------------------------------------------|
 | 2018 – 2019                  | Coach und Schulungen zur entwickelten Software (Projekt Shop Manager) | Universal Music, internationales Team (AU, USA, IN) | Mitarbeiter von Universal Music; Teilnehmerzahl ⟦PLATZHALTER⟧ |
 | 07/2017 – 09/2018            | Schulungen intern                                         | blugento GmbH                                | ⟦PLATZHALTER: Teilnehmer⟧ |
-| 2005                         | Dozent und Coach, Weiterbildungsmaßnahme Internetseitenentwicklung (CMS, MVC, Frameworks, Joomla!) | Berufs-Förderungs-Werk Leipzig | Teilnehmer der Weiterbildung; Anzahl ⟦PLATZHALTER⟧ |
+| 07/2009 – 08/2009            | Dozent und Coach, Weiterbildungsmaßnahme Internetseitenentwicklung (CMS, MVC, Frameworks, Joomla!) | Berufs-Förderungs-Werk Leipzig | Teilnehmer der Weiterbildung; Anzahl ⟦PLATZHALTER⟧ |
 | ⟦PLATZHALTER: seit wann⟧     | Interne Schulungen zu KI und Observability (wiederholt)   | Thinkport GmbH                               | Interne Teams; Teilnehmer ⟦PLATZHALTER⟧ |
 | ⟦PLATZHALTER: seit wann⟧     | Trainer, bei Thinkport gelistet ⟦PLATZHALTER: Themen⟧         | Thinkport GmbH                                   | ⟦PLATZHALTER: Zielgruppe⟧ |
 | ⟦PLATZHALTER: seit wann⟧     | Organisator der LoRaWAN Leipzig Usergroup (Meetup)        | Austausch zu IoT und LoRaWAN                 | Entwickler, Maker, Unternehmen |
