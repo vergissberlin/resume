@@ -11,6 +11,7 @@ _help:
     printf '\n%s%sresume%s %s— build tasks%s\n\n' "$X" "$C" "$Z" "$D" "$Z"
     printf '  %sbuild%s              %sDefault PDF + EPUB%s\n' "$G" "$Z" "$D" "$Z"
     printf '  %sbuild-iot%s           %sIoT profile variant%s\n' "$G" "$Z" "$D" "$Z"
+    printf '  %sbuild-ai%s            %sAI architect profile variant%s\n' "$G" "$Z" "$D" "$Z"
     printf '  %sbuild-profile%s %s<name>%s  %sCustom profile override%s\n' "$G" "$Z" "$Y" "$Z" "$D" "$Z"
     printf '  %sbuild-letter%s %s<slug>%s   %sDefault + cover letter%s\n' "$G" "$Z" "$Y" "$Z" "$D" "$Z"
     printf '  %sbuild-letter-iot%s %s<slug>%s %sIoT + cover letter%s\n' "$G" "$Z" "$Y" "$Z" "$D" "$Z"
@@ -62,6 +63,14 @@ build-iot: (_msg "Building IoT profile…" "magenta")
     G=$'\033[32m' D=$'\033[2m' Z=$'\033[0m'
     printf '\n%s✓%s IoT build complete. %sjust ls%s\n\n' "$G" "$Z" "$D" "$Z"
 
+# Build AI-architect-focused resume variant
+build-ai: (_msg "Building AI profile…" "magenta")
+    #!/usr/bin/env bash
+    set -euo pipefail
+    ./Scripts/build.sh --profile=ai
+    G=$'\033[32m' D=$'\033[2m' Z=$'\033[0m'
+    printf '\n%s✓%s AI build complete. %sjust ls%s\n\n' "$G" "$Z" "$D" "$Z"
+
 # Build default resume with local cover letter (e.g. `just build-letter acme-gmbh`)
 build-letter letter: (_msg "Building default + letter: {{letter}}" "cyan")
     #!/usr/bin/env bash
@@ -94,6 +103,7 @@ build-all:
     printf '\n%s%s▶ Building all variants…%s\n' "$X" "$B" "$Z"
     just build
     just build-iot
+    just build-ai
     printf '%s✓%s All builds complete.\n\n' "$G" "$Z"
 
 # Remove build artifacts
