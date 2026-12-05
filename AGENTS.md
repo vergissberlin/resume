@@ -97,6 +97,13 @@ When adding profile-specific content:
 
 The build script picks the override automatically when the file exists; otherwise it falls back to `Content/<file>.md`.
 
+Optional variables in `.env.<profile>` narrow what a profile builds (space-separated file names):
+
+- `RESUME_FILES` – which `Content/*.md` files are built as single PDFs (default: all).
+- `RESUME_COMBINED_FILES` – which of those go into the combined PDF/EPUB (default: all).
+
+The `ki-enablement` profile uses both: its combined PDF is a compact CV (`defaults-pdf-ki-enablement.yml`, no title page, no TOC, max. 4 pages, below 2 MB), the portfolio is a separate PDF. Its `2-portfolio.md` is a symlink to the `ai` profile's portfolio. Placeholders that still need facts from the maintainer are written as `⟦PLATZHALTER: …⟧` and are visible in the PDF on purpose.
+
 ### Editing markdown
 
 - Keep heading hierarchy clean – `build.sh` extracts the first `# ` as the document title for single-file PDFs.

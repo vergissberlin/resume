@@ -1,0 +1,32 @@
+# Compact CV (no title page, no table of contents) for the ki-enablement profile.
+template: eisvogel
+pdf-engine: lualatex
+data-dir: /opt/pandoc
+listings: true
+dpi: 150
+toc: false
+columns: 2
+from: markdown
+to: pdf
+variables:
+  lang: de
+  titlepage: false
+  book: false
+  fontsize: 9pt
+  geometry:
+    - top=16mm
+    - bottom=18mm
+    - left=16mm
+    - right=16mm
+  footnotes-pretty: true
+  table-use-row-colors: false
+  header-includes:
+    - \hypersetup{
+      colorlinks=true,
+      allbordercolors={0 0 0},
+      pdfborderstyle={/S/U/W 1},
+      linkcolor=blue,
+      citecolor=gray,
+      filecolor=blue,
+      urlcolor=blue,
+      pagebackref=true}
