@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.8.0](https://github.com/vergissberlin/resume/compare/1.7.0...1.8.0) (2026-12-05)
+
+
+### Funktionen
+
+* add ki-enablement profile (compact CV for AI consulting and enablement) ([#26](https://github.com/vergissberlin/resume/issues/26)) ([864e1a3](https://github.com/vergissberlin/resume/commit/864e1a3db89adaca647bf8fce54cbc8cc8b62d07))
+
+
+### Fehlerbehebungen
+
+* set BFW training period to 07/2009 - 08/2009 in ki-enablement CV ([#28](https://github.com/vergissberlin/resume/issues/28)) ([b75c512](https://github.com/vergissberlin/resume/commit/b75c512e2c94bc6faca981122020a29de84280a4))
+
 ## [1.7.0](https://github.com/vergissberlin/resume/compare/1.6.0...1.7.0) (2026-12-05)
 
 
